@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "get-mcp-ads": {
+      "url": "https://mcp.getmcpads.com/mcp"
+    }
+  }
+}
