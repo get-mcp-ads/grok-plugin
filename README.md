@@ -1,6 +1,6 @@
 # Get MCP Ads plugin for Grok Bot and Grok Build
 
-Get MCP Ads connects your AI assistant to your advertising and analytics accounts: Meta, Google Ads, TikTok, Pinterest, Snapchat, Microsoft Advertising, Amazon Ads, Apple Ads, X Ads, LinkedIn, Reddit, RTB House, Google Analytics and Search Console.
+Agentic ads manager. MCP server and plugin for reading performance, auditing accounts, analyzing creatives, launching campaigns and changing budgets or statuses after a confirmed preview, across 14 advertising and analytics platforms: Meta (Facebook and Instagram), Google Ads, TikTok, Pinterest, Snapchat, Microsoft Advertising, Amazon Ads, Apple Ads, X Ads, LinkedIn Ads, Reddit Ads, RTB House, Google Analytics and Google Search Console.
 
 This plugin adds the Get MCP Ads remote MCP server and a set of skills for common paid media work: weekly reviews, cross-platform comparisons, account audits, creative fatigue, anomaly investigation, budget reallocation and creative reports.
 

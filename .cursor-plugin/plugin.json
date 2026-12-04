@@ -1,7 +1,7 @@
 {
   "name": "get-mcp-ads",
-  "version": "1.0.0",
-  "description": "Read and safely manage Meta, Google Ads, TikTok, Pinterest, Snapchat, Microsoft, Amazon, Apple, X, LinkedIn, Reddit and RTB House ad accounts, with Google Analytics and Search Console, through one MCP connector.",
+  "version": "1.0.1",
+  "description": "Agentic ads manager. MCP server and plugin for reading performance, auditing accounts, analyzing creatives, launching campaigns and changing budgets or statuses after a confirmed preview, across 14 advertising and analytics platforms: Meta (Facebook and Instagram), Google Ads, TikTok, Pinterest, Snapchat, Microsoft Advertising, Amazon Ads, Apple Ads, X Ads, LinkedIn Ads, Reddit Ads, RTB House, Google Analytics and Google Search Console.",
   "author": {
     "name": "Get MCP Ads",
     "email": "hello@getmcpads.com"
@@ -9,6 +9,16 @@
   "homepage": "https://www.getmcpads.com",
   "repository": "https://github.com/get-mcp-ads/grok-plugin",
   "license": "MIT",
-  "keywords": ["advertising", "meta ads", "google ads", "tiktok ads", "paid media", "marketing analytics", "agency", "ppc", "mcp"],
+  "keywords": [
+    "advertising",
+    "meta ads",
+    "google ads",
+    "tiktok ads",
+    "paid media",
+    "marketing analytics",
+    "agency",
+    "ppc",
+    "mcp"
+  ],
   "logo": "assets/logo.png"
 }
